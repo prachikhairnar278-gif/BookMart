@@ -1,0 +1,643 @@
+/* =========================================
+   CHECKOUT PAGE - ELSA WOODS
+========================================= */
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f8f8;
+    color: #333;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    width: 100%;
+    height: 80px;
+
+    background: #ffffff;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 8%;
+
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* LOGO */
+
+.logo {
+    font-size: 34px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #f48ca6;
+}
+
+
+/* BACK BUTTON */
+
+.back-btn {
+    background: #f48ca6;
+    color: #ffffff;
+
+    padding: 12px 22px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+    word-spacing: normal;
+}
+
+.back-btn:hover {
+    background: #222222;
+}
+
+
+/* =========================================
+   MAIN CHECKOUT LAYOUT
+========================================= */
+
+.checkout-container {
+
+    width: 90%;
+    max-width: 1250px;
+
+    margin: 40px auto;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    gap: 30px;
+
+    align-items: start;
+}
+
+
+/* =========================================
+   LEFT CHECKOUT FORM
+========================================= */
+
+.checkout-left {
+
+    width: 100%;
+
+    background: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+
+/* CHECKOUT TITLE */
+
+.checkout-left h1 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 42px;
+
+    margin-bottom: 30px;
+
+    color: #222222;
+}
+
+
+/* =========================================
+   FORM SECTION
+========================================= */
+
+.form-section {
+
+    margin-bottom: 30px;
+}
+
+
+/* SECTION HEADING */
+
+.form-section h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 28px;
+
+    margin-bottom: 20px;
+
+    color: #222222;
+}
+
+
+/* ICON */
+
+.form-section h2 i {
+
+    color: #f48ca6;
+
+    margin-right: 8px;
+}
+
+
+/* =========================================
+   INPUT GROUP
+========================================= */
+
+.input-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 18px;
+}
+
+
+/* LABEL */
+
+.input-group label {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+
+    color: #333333;
+}
+
+
+/* INPUT + TEXTAREA */
+
+.input-group input,
+.input-group textarea {
+
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    font-family: 'Poppins', sans-serif;
+
+    transition: 0.3s ease;
+}
+
+
+/* FOCUS */
+
+.input-group input:focus,
+.input-group textarea:focus {
+
+    border-color: #f48ca6;
+
+    box-shadow: 0 0 0 3px rgba(244, 140, 166, 0.12);
+}
+
+
+/* TEXTAREA */
+
+.input-group textarea {
+
+    min-height: 110px;
+
+    resize: vertical;
+}
+
+
+/* =========================================
+   TWO INPUTS IN ONE ROW
+========================================= */
+
+.input-row {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+}
+
+
+/* =========================================
+   PAYMENT OPTIONS
+========================================= */
+
+.payment-option {
+
+    display: block;
+
+    width: 100%;
+
+    border: 1px solid #dddddd;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin-bottom: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.payment-option:hover {
+
+    border-color: #f48ca6;
+
+    background: #fff8fa;
+}
+
+
+/* RADIO BUTTON */
+
+.payment-option input {
+
+    accent-color: #f48ca6;
+
+    margin-right: 10px;
+}
+
+
+/* PAYMENT ICON */
+
+.payment-option i {
+
+    color: #f48ca6;
+
+    margin-right: 8px;
+}
+
+
+/* =========================================
+   PLACE ORDER BUTTON
+========================================= */
+
+.place-order {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #f48ca6;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.place-order:hover {
+
+    background: #222222;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   RIGHT SIDE - ORDER SUMMARY
+========================================= */
+
+.checkout-right {
+
+    width: 100%;
+}
+
+
+/* SUMMARY BOX */
+
+.order-summary {
+
+    width: 100%;
+
+    background: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+
+    position: sticky;
+
+    top: 20px;
+}
+
+
+/* SUMMARY TITLE */
+
+.order-summary h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+    color: #222222;
+}
+
+
+/* HORIZONTAL LINE */
+
+.order-summary hr {
+
+    border: none;
+
+    border-top: 1px solid #eeeeee;
+
+    margin: 18px 0;
+}
+
+
+/* =========================================
+   CHECKOUT BOOK ITEM
+========================================= */
+
+.checkout-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 18px;
+}
+
+
+/* BOOK IMAGE */
+
+.checkout-item img {
+
+    width: 65px;
+
+    height: 85px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+
+/* BOOK NAME */
+
+.checkout-item h3 {
+
+    font-size: 16px;
+
+    color: #333333;
+}
+
+
+/* BOOK PRICE */
+
+.checkout-item p {
+
+    color: #f48ca6;
+
+    font-weight: 600;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   SUMMARY ROW
+========================================= */
+
+.summary-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin: 15px 0;
+
+    font-size: 16px;
+}
+
+
+/* TOTAL */
+
+.summary-row.total {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #222222;
+}
+
+
+/* FREE DELIVERY */
+
+.free {
+
+    color: green;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   DESKTOP SCREEN
+========================================= */
+
+@media (min-width: 901px) {
+
+    .checkout-container {
+
+        display: grid;
+
+        grid-template-columns: 1.5fr 1fr;
+
+        gap: 30px;
+
+        align-items: start;
+    }
+
+    .checkout-left {
+
+        grid-column: 1;
+    }
+
+    .checkout-right {
+
+        grid-column: 2;
+    }
+
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .checkout-container {
+
+        width: 90%;
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .checkout-left,
+
+    .checkout-right {
+
+        width: 100%;
+    }
+
+    .order-summary {
+
+        position: static;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    header {
+
+        height: auto;
+
+        padding: 15px 5%;
+
+        gap: 15px;
+    }
+
+    .logo {
+
+        font-size: 28px;
+    }
+
+    .back-btn {
+
+        padding: 10px 16px;
+
+        font-size: 13px;
+    }
+
+    .checkout-container {
+
+        width: 95%;
+
+        margin: 25px auto;
+
+        gap: 20px;
+    }
+
+    .checkout-left,
+
+    .order-summary {
+
+        padding: 20px;
+    }
+
+    .checkout-left h1 {
+
+        font-size: 36px;
+    }
+
+    .form-section h2 {
+
+        font-size: 25px;
+    }
+
+    .input-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+    .summary-row.total {
+
+        font-size: 20px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .logo {
+
+        font-size: 25px;
+    }
+
+    .back-btn {
+
+        padding: 9px 12px;
+
+        font-size: 12px;
+    }
+
+    .checkout-left h1 {
+
+        font-size: 32px;
+    }
+
+}

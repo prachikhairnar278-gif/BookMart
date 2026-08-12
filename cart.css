@@ -1,0 +1,352 @@
+/*=====================================
+        GOOGLE FONT & RESET
+======================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f8f8;
+    color:#333;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+/*=====================================
+            HEADER
+======================================*/
+
+header{
+    width:100%;
+    height:80px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 8%;
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+}
+
+.logo{
+    font-size:34px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+}
+
+.logo span{
+    color:#f48ca6;
+}
+
+.back-btn{
+    background:#f48ca6;
+    color:#fff;
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.back-btn:hover{
+    background:#222;
+}
+
+/*=====================================
+        LAYOUT
+======================================*/
+
+.cart-container{
+    width:90%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+.cart-left h2{
+    margin-bottom:25px;
+    font-size:34px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+/*=====================================
+        CART CARD
+======================================*/
+
+.cart-card{
+    display:flex;
+    gap:25px;
+    background:#fff;
+    border-radius:18px;
+    padding:20px;
+    margin-bottom:25px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.cart-card img{
+    width:170px;
+    height:230px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.details{
+    flex:1;
+}
+
+.details h3{
+    font-size:28px;
+    margin-bottom:12px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.rating{
+    color:#ff9800;
+    margin-bottom:15px;
+}
+
+.price{
+    color:#f48ca6;
+    font-size:26px;
+    font-weight:bold;
+    margin-bottom:18px;
+}
+/*=====================================
+        QUANTITY
+======================================*/
+
+.qty{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin:20px 0;
+}
+
+.qty button{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#f48ca6;
+    color:#fff;
+    font-size:20px;
+}
+
+.qty button:hover{
+    background:#222;
+}
+
+.qty span{
+    width:35px;
+    text-align:center;
+    font-size:18px;
+    font-weight:600;
+}
+
+/*=====================================
+        ACTION BUTTONS
+======================================*/
+
+.actions{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.actions button{
+    padding:12px 18px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.save{
+    background:#ffe4ec;
+    color:#f06292;
+}
+
+.remove{
+    background:#ffebee;
+    color:#d32f2f;
+}
+
+.buy{
+    background:#f48ca6;
+    color:#fff;
+}
+
+.buy:hover{
+    background:#222;
+}
+
+.save:hover{
+    background:#f8bbd0;
+}
+
+.remove:hover{
+    background:#ffcdd2;
+}
+
+/*=====================================
+        PRICE SUMMARY
+======================================*/
+
+.summary{
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    position:sticky;
+    top:20px;
+}
+
+.summary h2{
+    margin-bottom:20px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:32px;
+}
+
+.summary hr{
+    border:none;
+    border-top:1px solid #eee;
+    margin:18px 0;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+    font-size:17px;
+}
+
+.total{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.free{
+    color:green;
+    font-weight:700;
+}
+
+.checkout{
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    background:#f48ca6;
+    color:#fff;
+    border-radius:8px;
+    font-size:17px;
+    font-weight:600;
+}
+
+.checkout:hover{
+    background:#222;
+}
+
+/*=====================================
+        EMPTY CART
+======================================*/
+
+.empty{
+    background:#fff;
+    text-align:center;
+    padding:60px 30px;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.empty h2{
+    margin-bottom:15px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+}
+
+.empty p{
+    color:#666;
+}
+
+/*=====================================
+        RESPONSIVE
+======================================*/
+
+@media (max-width:992px){
+
+    .cart-container{
+        grid-template-columns:1fr;
+    }
+
+    .summary{
+        position:static;
+    }
+
+}
+
+@media (max-width:768px){
+
+    header{
+        padding:0 5%;
+        flex-direction:column;
+        height:auto;
+        gap:15px;
+        padding-top:15px;
+        padding-bottom:15px;
+    }
+
+    .cart-container{
+        width:95%;
+    }
+
+    .cart-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .cart-card img{
+        width:220px;
+        height:300px;
+        margin:auto;
+    }
+
+    .actions{
+        justify-content:center;
+    }
+
+    .qty{
+        justify-content:center;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo{
+        font-size:28px;
+    }
+
+    .details h3{
+        font-size:24px;
+    }
+
+    .summary h2{
+        font-size:28px;
+    }
+
+}

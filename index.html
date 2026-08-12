@@ -1,0 +1,1904 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Story mart - Premium Online Book Store">
+    <meta name="keywords" content="Books, Book Store, Novel, Reading, Library">
+    <meta name="author" content="Story mart">
+
+    <title>Story mart| Online Book Store</title>
+
+    <link rel="stylesheet" href="new.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+<style>
+/* Smaller book boxes */
+.product-container {
+    gap: 22px;
+}
+
+.product-container .card {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.product-container .card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-container .card-content {
+    padding: 14px;
+}
+
+.product-container .card h3 {
+    font-size: 19px;
+    margin: 9px 0;
+}
+
+.product-container .card .price {
+    font-size: 20px;
+    margin: 7px 0 12px;
+}
+
+.product-container .add-cart {
+    padding: 9px 12px;
+}
+
+.category-explore {
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .product-container .card img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    .product-container .card img {
+        height: 180px;
+    }
+}
+</style>
+
+</head>
+
+
+<body>
+
+
+    <!-- TOP BAR -->
+
+    <div class="top-bar">
+
+        📚 Free Shipping on Orders Over ₹50 |
+        New Collection Available Now
+
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+
+        <div class="logo">
+
+          Story <span>mart</span>
+
+        </div>
+
+
+        <nav id="navbar">
+
+            <ul>
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#shop">Shop</a>
+                </li>
+
+                <li>
+                    <a href="#features">Features</a>
+                </li>
+
+                <li>
+                    <a href="#categories">Categories</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <div class="header-icons">
+
+
+            <!-- SEARCH -->
+
+            <button
+                class="icon-btn"
+                id="searchBtn"
+                aria-label="Search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+           <!-- Wishlist -->
+    <a href="wishlist.html" class="icon-btn wishlist-btn" title="Wishlist">
+        <i class="fa-solid fa-heart"></i>
+        <span class="wishlist-count" id="wishlistCount">0</span>
+    </a>
+
+
+            <!-- CART -->
+
+            <button
+                class="cart-btn"
+                onclick="window.location.href='cart.html'"
+                aria-label="Shopping Cart">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <span class="cart-count">0</span>
+
+            </button>
+
+
+            
+
+        </div>
+
+
+    </header>
+
+
+    <!-- SEARCH BOX -->
+
+    <div
+        class="search-box"
+        id="searchBox">
+
+
+        <div class="search-inner">
+
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search book name or category...">
+
+
+            <button
+                id="closeSearch"
+                aria-label="Close Search">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+    <!-- HERO -->
+<section class="hero" id="home">
+
+
+        <div class="hero-content">
+
+
+            <span class="sub-title">
+
+                ✨ Best Selling Books Collection
+
+            </span>
+
+
+            <h1>
+
+                Books,
+                <br>
+
+                Coffee &
+
+                <br>
+
+                Cozy Moments.
+
+            </h1>
+
+
+            <p>
+
+                Discover beautifully curated books,
+                inspiring stories and exclusive collections
+                for every passionate reader.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+
+                <a
+                    href="#shop"
+                    class="primary-btn">
+
+                    Shop Now
+
+                </a>
+
+
+                <a
+                    href="#categories"
+                    class="secondary-btn">
+
+                    Explore
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+        <div class="hero-image">
+
+
+            <img
+                src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=900"
+                alt="Book Collection">
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- 16 BOOKS -->
+
+    <section
+        class="products"
+        id="shop">
+
+
+        <div class="section-title">
+
+
+            <span>
+
+                Popular Collection
+
+            </span>
+
+
+            <h2>
+
+                Best Selling Books
+
+            </h2>
+
+
+            <p>
+
+                Handpicked books loved by thousands
+                of readers around the world.
+
+            </p>
+
+
+        </div>
+
+
+        <div class="product-container">
+
+
+            <!-- BOOK 1 -->
+
+            <div class="card" data-format="Hardcover">
+
+                <img
+                    src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600"
+                    alt="The Road Trip">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Romance
+
+                    </span>
+
+
+                    <h3>
+
+                        The Road Trip
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹240
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 2 -->
+
+            <div class="card" data-format="Fiction">
+
+                <img
+                    src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600"
+                    alt="The Brunch Hour">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Fiction
+
+                    </span>
+
+
+                    <h3>
+
+                        The Brunch Hour
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹295
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 3 -->
+
+            <div class="card" data-format="Audiobooks">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600"
+                    alt="The Night We Met">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Novel
+
+                    </span>
+
+
+                    <h3>
+
+                        The Night We Met
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹300
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 4 -->
+
+            <div class="card" data-format="E-Books">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600"
+                    alt="Trust The Timing">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Bestseller
+
+                    </span>
+
+
+                    <h3>
+
+                        Trust The Timing
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹299
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 5 -->
+
+            <div class="card" data-format="Hardcover">
+
+                <img
+                    src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=600"
+                    alt="Atomic Habits">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Self Help
+
+                    </span>
+
+
+                    <h3>
+
+                        Atomic Habits
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹400
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 6 -->
+
+            <div class="card" data-format="Fiction">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600"
+                    alt="The Alchemist">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Fiction
+
+                    </span>
+
+
+                    <h3>
+
+                        The Alchemist
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹500
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 7 -->
+
+            <div class="card" data-format="Hardcover">
+
+                <img
+                    src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=600"
+                    alt="Rich Dad Poor Dad">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Finance
+
+                    </span>
+
+
+                    <h3>
+
+                        Rich Dad Poor Dad
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹205
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 8 -->
+
+            <div class="card" data-format="E-Books">
+
+                <img
+                    src="https://images.unsplash.com/photo-1511108690759-009324a90311?w=600"
+                    alt="Think and Grow Rich">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Motivation
+
+                    </span>
+
+
+                    <h3>
+
+                        Think and Grow Rich
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹350
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 9 -->
+
+            <div class="card" data-format="Audiobooks">
+
+                <img
+                    src="https://images.unsplash.com/photo-1510172951991-856a654063f9?w=600"
+                    alt="The Power of Now">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Spirituality
+
+                    </span>
+
+
+                    <h3>
+
+                        The Power of Now
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹550
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 10 -->
+
+            <div class="card" data-format="Hardcover">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600"
+                    alt="Ikigai">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Lifestyle
+
+                    </span>
+
+
+                    <h3>
+
+                        Ikigai
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹400
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 11 -->
+
+            <div class="card" data-format="E-Books">
+
+                <img
+                    src="https://images.unsplash.com/photo-1495640388908-05fa85288e61?w=600"
+                    alt="The Psychology of Money">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Finance
+
+                    </span>
+
+
+                    <h3>
+
+                        The Psychology of Money
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹299
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 12 -->
+
+            <div class="card" data-format="Fiction">
+
+                <img
+                    src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=600"
+                    alt="The Secret">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Motivation
+
+                    </span>
+
+
+                    <h3>
+
+                        The Secret
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹250
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 13 -->
+
+            <div class="card" data-format="Hardcover">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600"
+                    alt="The 5 AM Club">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Self Help
+
+                    </span>
+
+
+                    <h3>
+
+                        The 5 AM Club
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹250
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 14 -->
+
+            <div class="card" data-format="Fiction">
+
+                <img
+                    src="https://images.unsplash.com/photo-1535398089889-dd807df1dfaa?w=600"
+                    alt="Harry Potter">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Fantasy
+
+                    </span>
+
+
+                    <h3>
+
+                        Harry Potter
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹299
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 15 -->
+
+            <div class="card" data-format="Audiobooks">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600"
+                    alt="The Great Gatsby">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Classic
+
+                    </span>
+
+
+                    <h3>
+
+                        The Great Gatsby
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹199
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 16 -->
+
+            <div class="card" data-format="E-Books">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600"
+                    alt="The Silent Patient">
+
+
+                <div class="card-content">
+
+                    <span class="category-tag">
+
+                        Thriller
+
+                    </span>
+
+
+                    <h3>
+
+                        The Silent Patient
+
+                    </h3>
+
+
+                    <p class="price">
+
+                        ₹299
+
+                    </p>
+
+
+                    <button class="add-cart">
+
+                        Add To Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        
+
+            <!-- BOOK 17 -->
+            <div class="card" data-format="Hardcover">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600" alt="The Mountain Is You">
+                <div class="card-content">
+                    <span class="category-tag">Self Help</span>
+                    <h3>The Mountain Is You</h3>
+                    <p class="price">₹399</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 18 -->
+            <div class="card" data-format="Fiction">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600" alt="It Ends with Us">
+                <div class="card-content">
+                    <span class="category-tag">Romance</span>
+                    <h3>It Ends with Us</h3>
+                    <p class="price">₹349</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 19 -->
+            <div class="card" data-format="E-Books">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600" alt="Verity">
+                <div class="card-content">
+                    <span class="category-tag">Thriller</span>
+                    <h3>Verity</h3>
+                    <p class="price">₹399</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 20 -->
+            <div class="card" data-format="Audiobooks">
+                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600" alt="The Midnight Library">
+                <div class="card-content">
+                    <span class="category-tag">Fiction</span>
+                    <h3>The Midnight Library</h3>
+                    <p class="price">₹379</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 21 -->
+            <div class="card" data-format="Fiction">
+                <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600" alt="The Kite Runner">
+                <div class="card-content">
+                    <span class="category-tag">Fiction</span>
+                    <h3>The Kite Runner</h3>
+                    <p class="price">₹399</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 22 -->
+            <div class="card" data-format="Hardcover">
+                <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600" alt="Deep Work">
+                <div class="card-content">
+                    <span class="category-tag">Self Help</span>
+                    <h3>Deep Work</h3>
+                    <p class="price">₹450</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 23 -->
+            <div class="card" data-format="E-Books">
+                <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600" alt="Start With Why">
+                <div class="card-content">
+                    <span class="category-tag">Motivation</span>
+                    <h3>Start With Why</h3>
+                    <p class="price">₹399</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 24 -->
+            <div class="card" data-format="Fiction">
+                <img src="https://images.unsplash.com/photo-1511108690759-009324a90311?w=600" alt="The Love Hypothesis">
+                <div class="card-content">
+                    <span class="category-tag">Romance</span>
+                    <h3>The Love Hypothesis</h3>
+                    <p class="price">₹350</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 25 -->
+            <div class="card" data-format="Audiobooks">
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600" alt="The Book Thief">
+                <div class="card-content">
+                    <span class="category-tag">Fiction</span>
+                    <h3>The Book Thief</h3>
+                    <p class="price">₹450</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 26 -->
+            <div class="card" data-format="Hardcover">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600" alt="A Man Called Ove">
+                <div class="card-content">
+                    <span class="category-tag">Fiction</span>
+                    <h3>A Man Called Ove</h3>
+                    <p class="price">₹399</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 27 -->
+            <div class="card" data-format="E-Books">
+                <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=600" alt="Think Like a Monk">
+                <div class="card-content">
+                    <span class="category-tag">Motivation</span>
+                    <h3>Think Like a Monk</h3>
+                    <p class="price">₹350</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 28 -->
+            <div class="card" data-format="Hardcover">
+                <img src="https://images.unsplash.com/photo-1495640388908-05fa85288e61?w=600" alt="The 48 Laws of Power">
+                <div class="card-content">
+                    <span class="category-tag">Self Help</span>
+                    <h3>The 48 Laws of Power</h3>
+                    <p class="price">₹499</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 29 -->
+            <div class="card" data-format="Fiction">
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600" alt="One Indian Girl">
+                <div class="card-content">
+                    <span class="category-tag">Romance</span>
+                    <h3>One Indian Girl</h3>
+                    <p class="price">₹299</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 30 -->
+            <div class="card" data-format="Audiobooks">
+                <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=600" alt="Tuesdays with Morrie">
+                <div class="card-content">
+                    <span class="category-tag">Classic</span>
+                    <h3>Tuesdays with Morrie</h3>
+                    <p class="price">₹299</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 31 -->
+            <div class="card" data-format="E-Books">
+                <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600" alt="The Power of Your Subconscious Mind">
+                <div class="card-content">
+                    <span class="category-tag">Motivation</span>
+                    <h3>The Power of Your Subconscious Mind</h3>
+                    <p class="price">₹299</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 32 -->
+            <div class="card" data-format="Hardcover">
+                <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=600" alt="The 7 Habits of Highly Effective People">
+                <div class="card-content">
+                    <span class="category-tag">Self Help</span>
+                    <h3>The 7 Habits of Highly Effective People</h3>
+                    <p class="price">₹449</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 33 -->
+            <div class="card" data-format="Audiobooks">
+                <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=600" alt="The Monk Who Sold His Ferrari">
+                <div class="card-content">
+                    <span class="category-tag">Motivation</span>
+                    <h3>The Monk Who Sold His Ferrari</h3>
+                    <p class="price">₹349</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 34 -->
+            <div class="card" data-format="Fiction">
+                <img src="https://images.unsplash.com/photo-1511108690759-009324a90311?w=600" alt="The Fault in Our Stars">
+                <div class="card-content">
+                    <span class="category-tag">Romance</span>
+                    <h3>The Fault in Our Stars</h3>
+                    <p class="price">₹329</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 35 -->
+            <div class="card" data-format="E-Books">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600" alt="Eleanor Oliphant Is Completely Fine">
+                <div class="card-content">
+                    <span class="category-tag">Fiction</span>
+                    <h3>Eleanor Oliphant Is Completely Fine</h3>
+                    <p class="price">₹399</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+
+
+            <!-- BOOK 36 -->
+            <div class="card" data-format="Hardcover">
+                <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600" alt="The Daily Stoic">
+                <div class="card-content">
+                    <span class="category-tag">Philosophy</span>
+                    <h3>The Daily Stoic</h3>
+                    <p class="price">₹399</p>
+                    <button class="add-cart">Add To Cart</button>
+                </div>
+            </div>
+</div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section
+        class="features"
+        id="features">
+
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <h3>
+
+                10,000+ Books
+
+            </h3>
+
+            <p>
+
+                Explore our huge collection
+                of books from every category.
+
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>
+
+                Fast Delivery
+
+            </h3>
+
+            <p>
+
+                Get your favourite books
+                delivered quickly and safely.
+
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-award"></i>
+
+            <h3>
+
+                Premium Quality
+
+            </h3>
+
+            <p>
+
+                Original books with premium
+                printing and packaging.
+
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <h3>
+
+                24×7 Support
+
+            </h3>
+
+            <p>
+
+                Friendly customer support
+                whenever you need help.
+
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section
+        class="categories"
+        id="categories">
+
+
+        <div class="section-title">
+
+            <span>
+
+                Browse Collection
+
+            </span>
+
+
+            <h2>
+
+                Shop By Category
+
+            </h2>
+
+        </div>
+
+
+        <div class="category-container">
+
+
+            <div class="category-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600"
+                    alt="Hardcover Books">
+
+                <h3>
+
+                    Hardcover
+
+                </h3>
+
+                <button class="category-explore" data-filter="Hardcover">
+
+                    Explore
+
+                </button>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600"
+                    alt="Fiction Books">
+
+                <h3>
+
+                    Fiction
+
+                </h3>
+
+                <button class="category-explore" data-filter="Fiction">
+
+                    Explore
+
+                </button>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600"
+                    alt="Audiobooks">
+
+                <h3>
+
+                    Audiobooks
+
+                </h3>
+
+                <button class="category-explore" data-filter="Audiobooks">
+
+                    Explore
+
+                </button>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600"
+                    alt="Ebooks">
+
+                <h3>
+
+                    E-Books
+
+                </h3>
+
+                <button class="category-explore" data-filter="E-Books">
+
+                    Explore
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about">
+
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=900"
+                alt="Reading Books">
+
+        </div>
+
+
+        <div class="about-content">
+
+
+            <span>
+
+                About Story mart
+
+            </span>
+
+
+            <h2>
+
+                Your Favourite Online Book Store
+
+            </h2>
+
+
+            <p>
+
+               Story mart brings together thousands
+                of inspiring books, best-selling novels,
+                educational books and exclusive collections
+                for readers of every age.
+
+            </p>
+
+
+            <p>
+
+                Our mission is to make reading enjoyable
+                with affordable prices, premium quality books
+                and quick delivery.
+
+            </p>
+
+
+            <a
+                href="#shop"
+                class="primary-btn">
+
+                Shop Collection
+
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+
+    <section class="newsletter">
+
+
+        <div class="newsletter-content">
+
+
+            <span>
+
+                Stay Updated
+
+            </span>
+
+
+            <h2>
+
+                Subscribe Our Newsletter
+
+            </h2>
+
+
+            <p>
+
+                Subscribe to receive exclusive offers,
+                latest arrivals, reading tips and exciting
+                discounts directly in your inbox.
+
+            </p>
+
+
+            <form class="newsletter-form">
+
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    required>
+
+
+                <button
+                    type="submit">
+
+                    Subscribe
+
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section
+        class="contact"
+        id="contact">
+
+
+        <div class="section-title">
+
+
+            <span>
+
+                Get In Touch
+
+            </span>
+
+
+            <h2>
+
+                Contact Us
+
+            </h2>
+
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <div class="contact-box">
+
+
+                <i class="fa-solid fa-location-dot"></i>
+
+
+                <h3>
+
+                    Address
+
+                </h3>
+
+
+                <p>
+
+                    123 Book Street,
+                    Mumbai, India
+
+                </p>
+
+
+            </div>
+
+
+            <div class="contact-box">
+
+
+                <i class="fa-solid fa-phone"></i>
+
+
+                <h3>
+
+                    Phone
+
+                </h3>
+
+
+                <p>
+
+                    +91 7709817205
+
+                </p>
+
+
+            </div>
+
+
+            <div class="contact-box">
+
+
+                <i class="fa-solid fa-envelope"></i>
+
+
+                <h3>
+
+                    Email
+
+                </h3>
+
+
+                <p>
+
+                    support@Storymart.com
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+
+        <div class="footer-container">
+
+
+            <div class="footer-box">
+
+
+                <h2>
+
+                    Story mart
+
+                </h2>
+
+
+                <p>
+
+                    Your one-stop destination
+                    for premium books, novels,
+                    educational resources and
+                    inspiring stories.
+
+                </p>
+
+
+            </div>
+
+
+            <div class="footer-box">
+
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+
+                <a href="#home">
+
+                    Home
+
+                </a>
+
+
+                <a href="#shop">
+
+                    Shop
+
+                </a>
+
+
+                <a href="#features">
+
+                    Features
+
+                </a>
+
+
+                <a href="#categories">
+
+                    Categories
+
+                </a>
+
+
+                <a href="#contact">
+
+                    Contact
+
+                </a>
+
+
+            </div>
+
+
+            <div class="footer-box">
+
+
+                <h3>
+
+                    Categories
+
+                </h3>
+
+
+                <a href="#shop">
+
+                    Romance
+
+                </a>
+
+
+                <a href="#shop">
+
+                    Novel
+
+                </a>
+
+
+                <a href="#shop">
+
+                    Fiction
+
+                </a>
+
+
+                <a href="#shop">
+
+                    E-Books
+
+                </a>
+
+
+                <a href="#shop">
+
+                    Audiobooks
+
+                </a>
+
+
+            </div>
+
+
+            <div class="footer-box">
+
+
+                <h3>
+
+                    Follow Us
+
+                </h3>
+
+
+                <div class="social-icons">
+
+
+                    <a href="#">
+
+                        <i class="fab fa-facebook-f"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-instagram"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-x-twitter"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-pinterest"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+
+            <p>
+
+                © 2026 Story mart.
+                All Rights Reserved.
+
+            </p>
+
+
+        </div>
+
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button
+        id="topBtn"
+        title="Back To Top">
+
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="new.js"></script>
+
+
+</body>
+
+</html>

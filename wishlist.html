@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Wishlist | Story mart</title>
+
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+
+            margin: 0;
+
+            font-family: Arial, sans-serif;
+
+            background: #fff8fa;
+
+            color: #222;
+
+        }
+
+
+        /* HEADER */
+
+        header {
+
+            padding: 20px 8%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            background: #fff;
+
+            box-shadow:
+                0 2px 12px rgba(0,0,0,0.08);
+
+        }
+
+
+        .logo {
+
+            font-size: 34px;
+
+            font-weight: 700;
+
+        }
+
+
+        .logo span {
+
+            color: #f48ca6;
+
+        }
+
+
+        .back {
+
+            background: #f48ca6;
+
+            color: #fff;
+
+            text-decoration: none;
+
+            padding: 12px 22px;
+
+            border-radius: 25px;
+
+            font-weight: 600;
+
+        }
+
+
+        /* CONTAINER */
+
+        .container {
+
+            padding: 45px 8%;
+
+        }
+
+
+        .container h1 {
+
+            font-size: 40px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        /* WISHLIST */
+
+        .wishlist {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 22px;
+
+        }
+
+
+        /* CARD */
+
+        .card {
+
+            background: #fff;
+
+            border-radius: 16px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 5px 20px
+                rgba(0,0,0,0.08);
+
+            transition: 0.3s;
+
+        }
+
+
+        .card:hover {
+
+            transform: translateY(-5px);
+
+        }
+
+
+        .card img {
+
+            width: 100%;
+
+            height: 230px;
+
+            object-fit: cover;
+
+        }
+
+
+        .content {
+
+            padding: 18px;
+
+        }
+
+
+        .content h3 {
+
+            margin: 8px 0;
+
+            font-size: 20px;
+
+        }
+
+
+        .price {
+
+            color: #f48ca6;
+
+            font-size: 20px;
+
+            font-weight: 700;
+
+        }
+
+
+        /* REMOVE BUTTON */
+
+        .remove {
+
+            border: none;
+
+            background: #ffe5ec;
+
+            color: #d22;
+
+            padding: 10px 15px;
+
+            border-radius: 8px;
+
+            cursor: pointer;
+
+            font-weight: 600;
+
+        }
+
+
+        .remove:hover {
+
+            background: #ffd0dc;
+
+        }
+
+
+        /* ADD TO CART */
+
+        .add-cart {
+
+            border: none;
+
+            background: #f48ca6;
+
+            color: white;
+
+            padding: 10px 15px;
+
+            border-radius: 8px;
+
+            cursor: pointer;
+
+            font-weight: 600;
+
+            margin-left: 6px;
+
+        }
+
+
+        .add-cart:hover {
+
+            background: #ef7191;
+
+        }
+
+
+        /* EMPTY */
+
+        .empty {
+
+            text-align: center;
+
+            padding: 60px 20px;
+
+            background: white;
+
+            border-radius: 16px;
+
+        }
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .wishlist {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            header {
+
+                padding: 18px 5%;
+
+            }
+
+
+            .logo {
+
+                font-size: 28px;
+
+            }
+
+
+            .container {
+
+                padding: 30px 5%;
+
+            }
+
+
+            .container h1 {
+
+                font-size: 30px;
+
+            }
+
+
+            .wishlist {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            Story <span>mart</span>
+
+        </div>
+
+
+        <a
+            class="back"
+            href="index.html"
+        >
+            ← Continue Shopping
+        </a>
+
+    </header>
+
+
+    <!-- WISHLIST -->
+
+    <div class="container">
+
+        <h1>
+            My Wishlist ❤️
+        </h1>
+
+
+        <div
+            id="wishlist"
+            class="wishlist"
+        ></div>
+
+    </div>
+
+
+    <script>
+
+        // ==========================
+        // DISPLAY WISHLIST
+        // ==========================
+
+        function displayWishlist() {
+
+            const list =
+                JSON.parse(
+                    localStorage.getItem("wishlist")
+                ) || [];
+
+
+            const box =
+                document.getElementById(
+                    "wishlist"
+                );
+
+
+            // EMPTY WISHLIST
+
+            if (list.length === 0) {
+
+                box.innerHTML = `
+
+                    <div class="empty">
+
+                        <h2>
+                            ❤️ Your Wishlist is Empty
+                        </h2>
+
+                        <p>
+                            Save your favourite
+                            books here.
+                        </p>
+
+                        <a href="index.html">
+
+                            <button class="add-cart">
+                                Continue Shopping
+                            </button>
+
+                        </a>
+
+                    </div>
+
+                `;
+
+                return;
+
+            }
+
+
+            // DISPLAY BOOKS
+
+            box.innerHTML =
+                list.map(
+                    (book, index) => `
+
+                    <div class="card">
+
+                        <img
+                            src="${book.image}"
+                            alt="${book.name}"
+                        >
+
+
+                        <div class="content">
+
+                            <h3>
+                                ${book.name}
+                            </h3>
+
+
+                            <p class="price">
+
+                                ₹${Number(
+                                    book.price
+                                ).toFixed(2)}
+
+                            </p>
+
+
+                            <button
+                                class="remove"
+                                onclick="removeWishlist(${index})"
+                            >
+                                🗑 Remove
+                            </button>
+
+
+                            <button
+                                class="add-cart"
+                                onclick="addToCart(${index})"
+                            >
+                                🛒 Add To Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                `
+                ).join("");
+
+        }
+
+
+        // ==========================
+        // REMOVE WISHLIST
+        // ==========================
+
+        function removeWishlist(index) {
+
+            let list =
+                JSON.parse(
+                    localStorage.getItem("wishlist")
+                ) || [];
+
+
+            list.splice(index, 1);
+
+
+            localStorage.setItem(
+                "wishlist",
+                JSON.stringify(list)
+            );
+
+
+            displayWishlist();
+
+        }
+
+
+        // ==========================
+        // ADD WISHLIST BOOK TO CART
+        // ==========================
+
+        function addToCart(index) {
+
+            let wishlist =
+                JSON.parse(
+                    localStorage.getItem("wishlist")
+                ) || [];
+
+
+            let cart =
+                JSON.parse(
+                    localStorage.getItem("cart")
+                ) || [];
+
+
+            const book =
+                wishlist[index];
+
+
+            if (!book) return;
+
+
+            const existing =
+                cart.find(
+                    item =>
+                        item.name === book.name
+                );
+
+
+            if (existing) {
+
+                existing.qty =
+                    (existing.qty || 1) + 1;
+
+            }
+
+            else {
+
+                cart.push({
+
+                    ...book,
+
+                    qty: 1
+
+                });
+
+            }
+
+
+            localStorage.setItem(
+                "cart",
+                JSON.stringify(cart)
+            );
+
+
+            alert(
+                book.name +
+                " added to Cart 🛒"
+            );
+
+        }
+
+
+        // LOAD WISHLIST
+
+        displayWishlist();
+
+    </script>
+
+
+</body>
+
+</html>
